@@ -27,13 +27,16 @@
 ## Установка и запуск
 
 1. **Клонируйте репозиторий**:
+
    git clone https://github.com/kmjnn/priyutik.git
    cd priyutik
 
 2. **Установите зависимости**:
+
    go mod tidy
 
 3. **Настройте конфигурацию**:
+
    - Создайте файл `.env` или `config.yaml` с параметрами:
      DB_HOST=localhost
      DB_PORT=5432
@@ -44,8 +47,10 @@
      JWT_SECRET=your_secret_key
 
 5. **Запустите сервер**:
+
    go run main.go
 
 6. **Откройте в браузере**:
+
    http://localhost:8080
 
